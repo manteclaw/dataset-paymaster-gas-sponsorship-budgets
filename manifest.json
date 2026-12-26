@@ -1,0 +1,66 @@
+{
+  "manifest_version": "1.0",
+  "slug": "paymaster-gas-sponsorship-budgets",
+  "title": "Synthetic Paymaster Gas Sponsorship Budgets Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2026-12-26",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "../generate.py",
+    "seed": 202612262,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 1600,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "app_type",
+    "chain",
+    "sponsored_users",
+    "cost_per_user_usd",
+    "monthly_budget_usd",
+    "spent_fraction",
+    "spent_usd",
+    "remaining_usd",
+    "exhausted",
+    "synthetic"
+  ],
+  "exclusions": [
+    "no real paymasters, apps, or users",
+    "no real wallets or personal data",
+    "no observed sponsorship data \u2014 all values modeled"
+  ],
+  "files": [
+    {
+      "path": "paymaster-gas-sponsorship-budgets.csv",
+      "sha256": "4a34411daf85fad325d73e8b1da3540d37aec30c6f019cb8cf0d4f83c40d5d97",
+      "bytes": 115842
+    },
+    {
+      "path": "paymaster-gas-sponsorship-budgets.json",
+      "sha256": "9ddd8528cb396ede03ee3bed8836810d0bc90f3edaab1e9bdba460f714ff03c5",
+      "bytes": 443714
+    },
+    {
+      "path": "sample/paymaster-gas-sponsorship-budgets-sample.csv",
+      "sha256": "c479964c63540942a0070a347f1f1102c5b927118c441270205144ae3e9f73a6",
+      "bytes": 1924
+    },
+    {
+      "path": "sample/paymaster-gas-sponsorship-budgets-sample.json",
+      "sha256": "418022f624d48cbc5e7a27fad9bb53b9c6c6c07fddbe83d236812a1cebe540f7",
+      "bytes": 6921
+    },
+    {
+      "path": "README.md",
+      "sha256": "6ca692d6fae362ded04dcca74ac14670598834100bbd751b2ab06ecc71c897b5",
+      "bytes": 2107
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}
